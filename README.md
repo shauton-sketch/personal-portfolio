@@ -28,7 +28,6 @@
 │   └── _cover.html         # 作品集幾何封面 SVG Macro
 ├── main.py                 # 本機開發啟動入口
 ├── requirements.txt        # Python 套件相依清單
-├── vercel.json             # Vercel 路由規則
 ├── .python-version         # 指定 Vercel Python 版本（3.12）
 └── .gitignore
 ```
