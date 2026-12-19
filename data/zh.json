@@ -5,10 +5,10 @@
   "other_lang_label": "EN",
   "current_lang_label": "繁中",
   "site": {
-    "name": "林知夏",
+    "name": "王長勝",
     "monogram": "SL",
     "role": "全端開發者 × 數位產品設計師",
-    "title": "林知夏 — 作品集與履歷",
+    "title": "王長勝 — 作品集與履歷",
     "description": "專注於 Python 網站開發、清晰資訊架構與溫暖易讀介面設計的個人作品集。",
     "location": "台北，台灣",
     "availability": "開放 2027 合作與全職機會",
@@ -28,7 +28,7 @@
   "hero": {
     "eyebrow": "PERSONAL FOLIO / 2026",
     "headline": "把複雜的想法，整理成溫暖而清晰的作品。",
-    "lead": "我是林知夏（Summer Lin），一位結合 Python 工程實作與雜誌感視覺排版的創作者。喜歡打造結構乾淨、讀起來舒服、維護起來零負擔的網頁體驗。",
+    "lead": "我是王長勝，一位結合 Python 工程實作與雜誌感視覺排版的創作者。喜歡打造結構乾淨、讀起來舒服、維護起來零負擔的網頁體驗。",
     "cta_primary": "瀏覽精選作品",
     "cta_secondary": "與我聯絡",
     "meta_items": [
@@ -223,7 +223,7 @@
     ]
   },
   "footer": {
-    "copyright": "© 2026 林知夏 · 範例作品集",
+    "copyright": "© 2026 王長勝 · 範例作品集",
     "colophon": "使用 Python / FastAPI / Jinja2 打造，部署於 Vercel。",
     "back_top": "回到頂部"
   },
