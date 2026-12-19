@@ -1,0 +1,48 @@
+{% macro project_cover(project, large=false) %}
+<div class="cover-art cover-{{ project.cover_theme }}{% if large %} cover-large{% endif %}" aria-hidden="true">
+  <div class="cover-top">
+    <span class="mono">{{ project.cover_caption }}</span>
+    <span class="mono">{{ project.year }}</span>
+  </div>
+  <div class="cover-motif-wrap">
+    {% if project.cover_motif == 'circles' %}
+      <svg viewBox="0 0 360 220" class="cover-svg" fill="none">
+        <circle cx="132" cy="112" r="76" stroke="currentColor" stroke-width="1.2" opacity="0.55" />
+        <circle cx="192" cy="112" r="76" fill="currentColor" opacity="0.14" />
+        <circle cx="228" cy="112" r="46" stroke="currentColor" stroke-width="1.2" opacity="0.85" />
+        <line x1="24" y1="112" x2="336" y2="112" stroke="currentColor" stroke-width="0.9" opacity="0.35" />
+      </svg>
+    {% elif project.cover_motif == 'arch' %}
+      <svg viewBox="0 0 360 220" class="cover-svg" fill="none">
+        <path d="M96 202V114C96 67.6 133.6 30 180 30C226.4 30 264 67.6 264 114V202" stroke="currentColor" stroke-width="1.2" opacity="0.65" />
+        <path d="M128 202V122C128 93.3 151.3 70 180 70C208.7 70 232 93.3 232 122V202" fill="currentColor" opacity="0.16" />
+        <rect x="64" y="182" width="232" height="1" fill="currentColor" opacity="0.45" />
+        <circle cx="180" cy="116" r="10" fill="currentColor" opacity="0.6" />
+      </svg>
+    {% elif project.cover_motif == 'grid' %}
+      <svg viewBox="0 0 360 220" class="cover-svg" fill="none">
+        <rect x="52" y="34" width="256" height="152" stroke="currentColor" stroke-width="1.1" opacity="0.5" />
+        <line x1="137" y1="34" x2="137" y2="186" stroke="currentColor" stroke-width="0.9" opacity="0.35" />
+        <line x1="223" y1="34" x2="223" y2="186" stroke="currentColor" stroke-width="0.9" opacity="0.35" />
+        <line x1="52" y1="85" x2="308" y2="85" stroke="currentColor" stroke-width="0.9" opacity="0.35" />
+        <line x1="52" y1="135" x2="308" y2="135" stroke="currentColor" stroke-width="0.9" opacity="0.35" />
+        <rect x="137" y="85" width="86" height="50" fill="currentColor" opacity="0.2" />
+        <circle cx="94" cy="60" r="10" fill="currentColor" opacity="0.55" />
+        <circle cx="266" cy="160" r="14" stroke="currentColor" stroke-width="1.2" opacity="0.7" />
+      </svg>
+    {% else %}
+      <svg viewBox="0 0 360 220" class="cover-svg" fill="none">
+        <path d="M24 156C96 156 122 64 192 64C262 64 274 140 336 140" stroke="currentColor" stroke-width="1.4" opacity="0.75" />
+        <path d="M24 176C106 176 130 92 200 92C270 92 280 162 336 162" stroke="currentColor" stroke-width="1" opacity="0.38" />
+        <path d="M24 132C86 132 114 40 184 40C254 40 270 116 336 116" stroke="currentColor" stroke-width="1" opacity="0.28" />
+        <circle cx="192" cy="64" r="6" fill="currentColor" opacity="0.85" />
+        <circle cx="112" cy="116" r="4" fill="currentColor" opacity="0.6" />
+      </svg>
+    {% endif %}
+  </div>
+  <div class="cover-bottom">
+    <span class="cover-num serif">{{ project.number }}</span>
+    <span class="cover-cat">{{ project.category }}</span>
+  </div>
+</div>
+{% endmacro %}

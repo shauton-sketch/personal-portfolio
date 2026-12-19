@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="{{ content.html_lang }}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ page_title }}</title>
+  <meta name="description" content="{{ page_description }}">
+
+  <link rel="canonical" href="{{ canonical_url }}">
+  <link rel="alternate" hreflang="zh-Hant" href="{{ zh_url }}">
+  <link rel="alternate" hreflang="en" href="{{ en_url }}">
+  <link rel="alternate" hreflang="x-default" href="{{ zh_url }}">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ page_title }}">
+  <meta property="og:description" content="{{ page_description }}">
+  <meta property="og:url" content="{{ canonical_url }}">
+  <meta property="og:site_name" content="{{ content.site.name }}">
+  <meta name="twitter:card" content="summary">
+  <meta name="theme-color" content="#FAF6F0">
+
+  <link rel="icon" type="image/svg+xml" href="/static/images/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Noto+Sans+TC:wght@400;500;600&family=Noto+Serif+TC:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a href="/{{ lang }}" class="brand" aria-label="{{ content.site.name }}">
+        <span class="brand-mark serif">{{ content.site.monogram }}</span>
+        <span class="brand-text">
+          <span class="brand-name">{{ content.site.name }}</span>
+          <span class="brand-sub mono">{{ content.site.issue_label }}</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        {% if is_home %}
+          <a href="#about" data-nav-link>{{ content.nav.about }}</a>
+          <a href="#projects" data-nav-link>{{ content.nav.projects }}</a>
+          <a href="#experience" data-nav-link>{{ content.nav.experience }}</a>
+          <a href="#skills" data-nav-link>{{ content.nav.skills }}</a>
+          <a href="#contact" data-nav-link>{{ content.nav.contact }}</a>
+        {% else %}
+          <a href="/{{ lang }}">{{ content.nav.back_home }}</a>
+          <a href="/{{ lang }}#projects">{{ content.nav.projects }}</a>
+          <a href="/{{ lang }}#contact">{{ content.nav.contact }}</a>
+        {% endif %}
+      </nav>
+
+      <div class="header-actions">
+        <a href="{{ switch_lang_url }}" class="lang-switch mono" aria-label="Switch language to {{ content.other_lang_label }}">
+          <span class="{% if lang == 'zh' %}is-active{% endif %}">繁中</span>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <span class="{% if lang == 'en' %}is-active{% endif %}">EN</span>
+        </a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+          aria-label="{{ content.nav.menu_open }}"
+          data-open-label="{{ content.nav.menu_open }}"
+          data-close-label="{{ content.nav.menu_close }}"
+          data-menu-toggle
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden data-mobile-menu>
+      <div class="container mobile-menu-inner">
+        {% if is_home %}
+          <a href="#about" data-mobile-link>{{ content.nav.about }}</a>
+          <a href="#projects" data-mobile-link>{{ content.nav.projects }}</a>
+          <a href="#experience" data-mobile-link>{{ content.nav.experience }}</a>
+          <a href="#skills" data-mobile-link>{{ content.nav.skills }}</a>
+          <a href="#contact" data-mobile-link>{{ content.nav.contact }}</a>
+        {% else %}
+          <a href="/{{ lang }}" data-mobile-link>{{ content.nav.back_home }}</a>
+          <a href="/{{ lang }}#projects" data-mobile-link>{{ content.nav.projects }}</a>
+          <a href="/{{ lang }}#contact" data-mobile-link>{{ content.nav.contact }}</a>
+        {% endif %}
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <p class="footer-copy">{{ content.footer.copyright }}</p>
+        <p class="footer-colophon">{{ content.footer.colophon }}</p>
+      </div>
+      <a href="#top" class="back-top mono">{{ content.footer.back_top }} ↑</a>
+    </div>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite" hidden data-toast></div>
+  <script src="/static/js/main.js" defer></script>
+</body>
+</html>

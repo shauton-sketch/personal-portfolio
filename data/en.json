@@ -1,0 +1,236 @@
+{
+  "lang": "en",
+  "html_lang": "en",
+  "other_lang": "zh",
+  "other_lang_label": "繁中",
+  "current_lang_label": "EN",
+  "site": {
+    "name": "Summer Lin",
+    "monogram": "SL",
+    "role": "Full-Stack Developer × Digital Product Designer",
+    "title": "Summer Lin — Portfolio & CV",
+    "description": "A personal portfolio focused on Python web development, clear information architecture, and warm editorial interfaces.",
+    "location": "Taipei, Taiwan",
+    "availability": "Open to collaborations & full-time roles in 2027",
+    "email": "hello@example.com",
+    "issue_label": "PORTFOLIO EDITION · 2026"
+  },
+  "nav": {
+    "about": "About",
+    "projects": "Projects",
+    "experience": "Experience",
+    "skills": "Skills",
+    "contact": "Contact",
+    "back_home": "Back to overview",
+    "menu_open": "Open menu",
+    "menu_close": "Close menu"
+  },
+  "hero": {
+    "eyebrow": "PERSONAL FOLIO / 2026",
+    "headline": "Turning complex ideas into warm, readable web experiences.",
+    "lead": "I'm Summer Lin, a creator blending Python engineering with editorial typography. I enjoy building clean, calm, and low-maintenance websites that stand the test of time.",
+    "cta_primary": "Explore Selected Work",
+    "cta_secondary": "Get in Touch",
+    "meta_items": [
+      { "label": "Based in", "value": "Taipei, Taiwan" },
+      { "label": "Focus", "value": "Python · FastAPI · UI Design" },
+      { "label": "Status", "value": "Available for conversations" }
+    ]
+  },
+  "about": {
+    "index": "01",
+    "label": "About",
+    "heading": "Editorial thinking meets maintainable code.",
+    "paragraphs": [
+      "Over the past few years, I have helped small teams and independent creators turn rough ideas into shipped websites. Whether shaping content hierarchy, writing backend routes, or tuning mobile reading rhythm, I start with two questions: 'Can a visitor grasp the point in three seconds?' and 'Will updating this copy six months from now still feel effortless?'",
+      "This site itself reflects how I like to build — powered by FastAPI and Jinja2 with structured JSON files. No heavy database, no fragile frontend toolchain, fast to deploy on Vercel, and easy to keep focused on content."
+    ],
+    "highlights": [
+      { "figure": "4+", "caption": "Years bridging engineering and UI design" },
+      { "figure": "18", "caption": "Launched showcase sites and web tools" },
+      { "figure": "100%", "caption": "Committed to readability, RWD, and contrast" }
+    ]
+  },
+  "projects_section": {
+    "index": "02",
+    "label": "Selected Work",
+    "heading": "Four recent case studies",
+    "intro": "Select any project to read the full context, design decisions, and technical setup.",
+    "view_case": "Read case study",
+    "back_to_list": "← Back to Selected Work",
+    "next_project": "Next Project",
+    "prev_project": "Previous Project",
+    "detail_labels": {
+      "year": "Year",
+      "role": "Role",
+      "stack": "Tools & Stack",
+      "duration": "Timeline",
+      "links": "Links",
+      "overview": "Overview",
+      "challenge": "The Challenge",
+      "solution": "Approach & Craft",
+      "outcome": "Outcome"
+    }
+  },
+  "projects": [
+    {
+      "slug": "tea-journal",
+      "number": "01",
+      "title": "Tea Journal",
+      "category": "Content Site · Brand Design",
+      "year": "2026",
+      "duration": "5 weeks",
+      "role": "Full-Stack Dev & Typography",
+      "summary": "A bilingual storytelling website for an independent tea grower in Taiwan, turning seasonal harvest notes and brewing guides into an online print-like journal.",
+      "tags": ["FastAPI", "Jinja2", "Editorial UI"],
+      "cover_theme": "terracotta",
+      "cover_motif": "circles",
+      "cover_caption": "ISSUE 01 — SPRING OOLONG",
+      "stack": ["Python", "FastAPI", "Jinja2", "CSS Grid", "Vercel"],
+      "overview": "The grower previously relied solely on social media posts where long-form orchard notes disappeared quickly. We reorganized their stories by harvest season and elevation so readers could browse like flipping through an independent magazine.",
+      "challenge": "Both Traditional Chinese and English editions needed to stay in sync, and the owner wanted to publish new seasonal batches in under ten minutes without touching HTML.",
+      "solution": "All text and tea profiles were separated into clean JSON files paired with reusable Jinja2 templates and SEO-friendly bilingual routes (/zh and /en) — zero database required.",
+      "outcome": "Average reading duration rose 2.4× compared to the old link page, English readership reached 38%, and seasonal updates are now handled completely in-house.",
+      "links": [
+        { "label": "Live Demo (placeholder)", "url": "https://example.com/tea-journal" },
+        { "label": "GitHub Repo (placeholder)", "url": "https://github.com" }
+      ]
+    },
+    {
+      "slug": "reading-shelf",
+      "number": "02",
+      "title": "Reading Shelf",
+      "category": "Personal Tool · IA",
+      "year": "2025",
+      "duration": "3 weeks",
+      "role": "Interface Design & Development",
+      "summary": "A quiet digital bookshelf organizing annual reading lists, excerpts, and cross-references with comfortable spacing tailored for mobile reading.",
+      "tags": ["Python", "JSON", "Responsive"],
+      "cover_theme": "sage",
+      "cover_motif": "arch",
+      "cover_caption": "INDEX 02 — ANNUAL NOTES",
+      "stack": ["Python", "FastAPI", "Jinja2", "Vanilla JS"],
+      "overview": "Most reading trackers feel overly busy and cluttered. This project returned to the simplest goal: reflecting meaningfully at year-end on what books stayed with you and why.",
+      "challenge": "Without a database, the site still needed clean per-book pages, crisp social preview metadata, and effortless maintenance.",
+      "solution": "Each book slug maps automatically to its own detail route with Open Graph tags and a warm paper color palette, making every note easy to link and share.",
+      "outcome": "Catalogued 60+ interdisciplinary books and became a frequently shared reading template among friends.",
+      "links": [
+        { "label": "Preview (placeholder)", "url": "https://example.com/reading-shelf" }
+      ]
+    },
+    {
+      "slug": "studio-calendar",
+      "number": "03",
+      "title": "Open Talks Calendar",
+      "category": "Event Site · Visual System",
+      "year": "2025",
+      "duration": "4 weeks",
+      "role": "Architecture & Frontend",
+      "summary": "A quarterly event microsite for a local design and coding community, keeping schedules, speaker bios, transit info, and FAQs easy to scan.",
+      "tags": ["FastAPI", "SEO", "RWD"],
+      "cover_theme": "ochre",
+      "cover_motif": "grid",
+      "cover_caption": "VOL. 03 — COMMUNITY SCHEDULE",
+      "stack": ["Python", "FastAPI", "Jinja2", "Semantic HTML", "Vercel"],
+      "overview": "Event details used to scatter across chat threads and social platforms, leaving attendees searching for directions at the last minute. We built a single fast entry point readable within one second on a phone.",
+      "challenge": "Venue Wi-Fi is often unreliable, so pages needed to stay tiny with minimal external JavaScript.",
+      "solution": "Skipped heavy client frameworks in favor of server-rendered HTML and under 10KB of CSS/JS served directly from Vercel's edge CDN.",
+      "outcome": "Scored 99 on mobile Lighthouse performance and cut day-of venue inquiries by 70%.",
+      "links": [
+        { "label": "Event Page (placeholder)", "url": "https://example.com/open-talks" }
+      ]
+    },
+    {
+      "slug": "field-notes",
+      "number": "04",
+      "title": "Field Notes: Taipei Walks",
+      "category": "Editorial Feature · i18n",
+      "year": "2024",
+      "duration": "6 weeks",
+      "role": "Editor & Web Developer",
+      "summary": "Six curated walking routes across Taipei featuring bookshops, cafés, and neighborhood architecture — designed equally for phones and A4 printing.",
+      "tags": ["Editorial", "Print CSS", "i18n"],
+      "cover_theme": "slate",
+      "cover_motif": "lines",
+      "cover_caption": "SERIES 04 — TAIPEI WALKS",
+      "stack": ["Python", "FastAPI", "Jinja2", "Print Stylesheet"],
+      "overview": "A personal experiment proving that a purely informational website can feel like a collectible travel zine rather than a rigid directory.",
+      "challenge": "The exact same routes had to feel natural on narrow phone screens while printing cleanly onto folded A4 sheets.",
+      "solution": "Crafted a dedicated `@media print` stylesheet alongside responsive type scales so screen and paper versions share consistent hierarchy and generous margins.",
+      "outcome": "Featured as a typography and responsive layout reference in two university design classes.",
+      "links": [
+        { "label": "Walk Guide (placeholder)", "url": "https://example.com/field-notes" }
+      ]
+    }
+  ],
+  "experience": {
+    "index": "03",
+    "label": "Experience",
+    "heading": "Work & education",
+    "items": [
+      {
+        "period": "2024 — Present",
+        "title": "Independent Full-Stack Developer / UI Designer",
+        "org": "Freelance · Taipei",
+        "description": "Partnering with brands and creators to ship bilingual showcase websites, portfolios, and lightweight Python web apps from information architecture through Vercel deployment."
+      },
+      {
+        "period": "2022 — 2024",
+        "title": "Product Engineer (Python / Web)",
+        "org": "Morning Light Digital Studio",
+        "description": "Led internal showcase templates using FastAPI and Jinja2, standardizing studio workflows and cutting small-site delivery time by 40%."
+      },
+      {
+        "period": "2018 — 2022",
+        "title": "B.A. in Information & Communications",
+        "org": "National Demo University (Sample)",
+        "description": "Focused on web programming, editorial storytelling, and typography. Thesis bilingual digital magazine earned department design honors."
+      }
+    ]
+  },
+  "skills": {
+    "index": "04",
+    "label": "Skills",
+    "heading": "Tools & craft",
+    "groups": [
+      {
+        "title": "Backend & Architecture",
+        "items": ["Python 3", "FastAPI", "Jinja2", "RESTful Design", "JSON / YAML Content", "Git / GitHub"]
+      },
+      {
+        "title": "Frontend & Layout",
+        "items": ["Semantic HTML5", "CSS Grid / Flexbox", "Responsive Design", "Vanilla JavaScript", "Accessible Contrast", "Print Stylesheets"]
+      },
+      {
+        "title": "Design & Content",
+        "items": ["Information Architecture", "Editorial Typography", "Figma Prototyping", "Bilingual Structuring", "SEO / Open Graph", "Vercel Deployment"]
+      }
+    ]
+  },
+  "contact": {
+    "index": "05",
+    "label": "Contact",
+    "heading": "Say hello anytime",
+    "description": "Whether you have a collaboration in mind, need a site refresh, or simply want to chat about Python and editorial design, feel free to write directly or connect below.",
+    "email_cta": "Send Email",
+    "copy_cta": "Copy Email",
+    "copied_toast": "Email address copied",
+    "social_label": "Elsewhere",
+    "socials": [
+      { "label": "GitHub", "handle": "@summerlin-demo", "url": "https://github.com" },
+      { "label": "LinkedIn", "handle": "in/summerlin-demo", "url": "https://linkedin.com" },
+      { "label": "Threads", "handle": "@summerlin.notes", "url": "https://www.threads.net" }
+    ]
+  },
+  "footer": {
+    "copyright": "© 2026 Summer Lin · Sample Portfolio",
+    "colophon": "Built with Python, FastAPI & Jinja2. Deployed on Vercel.",
+    "back_top": "Back to top"
+  },
+  "not_found": {
+    "code": "404",
+    "heading": "Page not found",
+    "description": "This address may have moved or been mistyped. Head back to the overview to continue exploring.",
+    "cta": "Return Home"
+  }
+}

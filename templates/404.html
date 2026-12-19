@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="not-found">
+  <div class="container not-found-inner">
+    <p class="eyebrow mono">{{ content.not_found.code }}</p>
+    <h1 class="serif not-found-heading">{{ content.not_found.heading }}</h1>
+    <p class="not-found-desc">{{ content.not_found.description }}</p>
+    <a href="/{{ lang }}" class="btn btn-primary">{{ content.not_found.cta }}</a>
+  </div>
+</section>
+{% endblock %}

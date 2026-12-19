@@ -1,0 +1,236 @@
+{
+  "lang": "zh",
+  "html_lang": "zh-Hant",
+  "other_lang": "en",
+  "other_lang_label": "EN",
+  "current_lang_label": "繁中",
+  "site": {
+    "name": "林知夏",
+    "monogram": "SL",
+    "role": "全端開發者 × 數位產品設計師",
+    "title": "林知夏 — 作品集與履歷",
+    "description": "專注於 Python 網站開發、清晰資訊架構與溫暖易讀介面設計的個人作品集。",
+    "location": "台北，台灣",
+    "availability": "開放 2027 合作與全職機會",
+    "email": "hello@example.com",
+    "issue_label": "作品集特輯 · 2026"
+  },
+  "nav": {
+    "about": "關於",
+    "projects": "作品",
+    "experience": "經歷",
+    "skills": "技能",
+    "contact": "聯絡",
+    "back_home": "返回總覽",
+    "menu_open": "開啟選單",
+    "menu_close": "關閉選單"
+  },
+  "hero": {
+    "eyebrow": "PERSONAL FOLIO / 2026",
+    "headline": "把複雜的想法，整理成溫暖而清晰的作品。",
+    "lead": "我是林知夏（Summer Lin），一位結合 Python 工程實作與雜誌感視覺排版的創作者。喜歡打造結構乾淨、讀起來舒服、維護起來零負擔的網頁體驗。",
+    "cta_primary": "瀏覽精選作品",
+    "cta_secondary": "與我聯絡",
+    "meta_items": [
+      { "label": "居住地", "value": "台北，台灣" },
+      { "label": "專長", "value": "Python · FastAPI · UI 設計" },
+      { "label": "狀態", "value": "歡迎交流與合作" }
+    ]
+  },
+  "about": {
+    "index": "01",
+    "label": "關於我",
+    "heading": "從編輯思維出發，寫出容易被理解的程式與介面。",
+    "paragraphs": [
+      "過去幾年間，我協助小型團隊與獨立創作者把腦中的點子變成真正能上線的網站。無論是內容整理、後端架構，還是手機版閱讀節奏，我都習慣先問：『訪客三秒內看得懂重點嗎？半年後改這段文字會不會很痛苦？』",
+      "這份網站本身就是我喜歡的風格——以 FastAPI + Jinja2 為核心，搭配結構化的 JSON 資料檔，不依賴笨重的資料庫或複雜前端打包流程，既能快速部署到 Vercel，也讓人專注在內容本身。"
+    ],
+    "highlights": [
+      { "figure": "4+", "caption": "年跨領域開發與介面設計經驗" },
+      { "figure": "18", "caption": "上線的展示網站與小型數位產品" },
+      { "figure": "100%", "caption": "重視可讀性、RWD 與無障礙對比" }
+    ]
+  },
+  "projects_section": {
+    "index": "02",
+    "label": "精選作品",
+    "heading": "近期完成的四件代表作",
+    "intro": "點選任一作品可閱讀完整的背景脈絡、設計決策與技術架構。",
+    "view_case": "閱讀詳情",
+    "back_to_list": "← 回到精選作品",
+    "next_project": "下一件作品",
+    "prev_project": "上一件作品",
+    "detail_labels": {
+      "year": "年份",
+      "role": "角色",
+      "stack": "技術與工具",
+      "duration": "時程",
+      "links": "相關連結",
+      "overview": "專案緣起",
+      "challenge": "面對的課題",
+      "solution": "解決方式與亮點",
+      "outcome": "成果與收穫"
+    }
+  },
+  "projects": [
+    {
+      "slug": "tea-journal",
+      "number": "01",
+      "title": "山霧茶誌 Tea Journal",
+      "category": "內容網站 · 品牌設計",
+      "year": "2026",
+      "duration": "5 週",
+      "role": "全端開發與排版設計",
+      "summary": "為台灣獨立茶農打造的雙語故事網站，將茶季筆記、產地風味與沖泡指南整理成如紙本期刊般的線上閱讀體驗。",
+      "tags": ["FastAPI", "Jinja2", "Editorial UI"],
+      "cover_theme": "terracotta",
+      "cover_motif": "circles",
+      "cover_caption": "ISSUE 01 — SPRING OOLONG",
+      "stack": ["Python", "FastAPI", "Jinja2", "CSS Grid", "Vercel"],
+      "overview": "客戶原本只有社群貼文，長篇的茶園記錄容易被演算法洗掉。我們重新梳理出以「茶季」與「海拔」為主軸的內容結構，讓訪客能像翻閱獨立雜誌一樣讀完每一批茶的風土故事。",
+      "challenge": "需要同時維護繁中與英文版本，而且茶農本人不熟悉程式碼，希望每次新茶上市都能自己在十分鐘內更新內容。",
+      "solution": "將所有文字與茶品資訊抽離為結構清晰的 JSON 檔案，搭配可重複使用的 Jinja2 模板與自動產生的雙語網址路徑（/zh、/en），完全免資料庫即可部署上線。",
+      "outcome": "上線後平均停留時間較過去導流頁提升 2.4 倍，英文訪客占比成長至 38%，客戶也能自行更新茶季資訊而無需工程協助。",
+      "links": [
+        { "label": "專案示範（範例連結）", "url": "https://example.com/tea-journal" },
+        { "label": "GitHub 原始碼（範例連結）", "url": "https://github.com" }
+      ]
+    },
+    {
+      "slug": "reading-shelf",
+      "number": "02",
+      "title": "靜讀書架 Reading Shelf",
+      "category": "個人工具 · 資訊架構",
+      "year": "2025",
+      "duration": "3 週",
+      "role": "介面設計與前端實作",
+      "summary": "將年度閱讀清單、書摘與延伸閱讀關聯整理為極簡網頁書架，重視手機單手閱讀的節奏與字體呼吸感。",
+      "tags": ["Python", "JSON", "Responsive"],
+      "cover_theme": "sage",
+      "cover_motif": "arch",
+      "cover_caption": "INDEX 02 — ANNUAL NOTES",
+      "stack": ["Python", "FastAPI", "Jinja2", "Vanilla JS"],
+      "overview": "許多閱讀紀錄工具功能太繁雜，最後反而讓人不想打開。這個專題回到最單純的需求：每年年底能好好回顧自己讀了什麼、留下哪些真正影響想法的句子。",
+      "challenge": "在沒有資料庫的情況下，既要維持版面乾淨，又要讓每本書擁有可分享的獨立頁面與良好預覽資訊。",
+      "solution": "透過 slug 自動映射每本書的詳情頁，內建 Open Graph 社群分享標籤與柔和的紙本配色系統，讓每篇書摘都適合直接分享給朋友。",
+      "outcome": "累積收錄超過 60 本跨領域書籍筆記，並成為好友間最常互傳的閱讀清單範本。",
+      "links": [
+        { "label": "線上預覽（範例連結）", "url": "https://example.com/reading-shelf" }
+      ]
+    },
+    {
+      "slug": "studio-calendar",
+      "number": "03",
+      "title": "巷口講座日曆 Open Talks",
+      "category": "活動官網 · 視覺系統",
+      "year": "2025",
+      "duration": "4 週",
+      "role": "系統架構與前端開發",
+      "summary": "為在地設計與程式社群整理的季刊式活動官網，清晰呈現每場講座時間、講者介紹、交通資訊與常見問題。",
+      "tags": ["FastAPI", "SEO", "RWD"],
+      "cover_theme": "ochre",
+      "cover_motif": "grid",
+      "cover_caption": "VOL. 03 — COMMUNITY SCHEDULE",
+      "stack": ["Python", "FastAPI", "Jinja2", "Semantic HTML", "Vercel"],
+      "overview": "社群活動過去散落在不同平台，參加者常在活動前一天找不到確切地點或議程更新。我們打造一個輕快好開的單一入口，手機打開一秒內就能看到關鍵資訊。",
+      "challenge": "講座當天現場網路訊號往往不穩，頁面必須極度輕量，也不能依賴過多外部腳本。",
+      "solution": "捨棄肥大的前端框架，採用伺服器端渲染 HTML 與不到 10KB 的精簡 CSS/JS，讓靜態資源直接由 Vercel CDN 邊緣節點派送。",
+      "outcome": "行動端 Lighthouse 效能分數達 99 分，活動前私訊詢問地點與時間的訊息減少了七成。",
+      "links": [
+        { "label": "活動頁面（範例連結）", "url": "https://example.com/open-talks" }
+      ]
+    },
+    {
+      "slug": "field-notes",
+      "number": "04",
+      "title": "城市步行地圖 Field Notes",
+      "category": "專題企劃 · 雙語排版",
+      "year": "2024",
+      "duration": "6 週",
+      "role": "企劃編輯與網頁開發",
+      "summary": "以六條台北散步路線為主題的圖文專題，收錄老書店、咖啡館與街區建築觀察，適合列印或手機帶著走。",
+      "tags": ["Editorial", "Print CSS", "i18n"],
+      "cover_theme": "slate",
+      "cover_motif": "lines",
+      "cover_caption": "SERIES 04 — TAIPEI WALKS",
+      "stack": ["Python", "FastAPI", "Jinja2", "Print Stylesheet"],
+      "overview": "這是一個結合攝影文字與網頁排版的個人實驗，想證明「純資訊網站」也能像一本值得收藏的旅遊小誌，而不只是生硬的清單。",
+      "challenge": "同一份內容需要同時在手機直屏閱讀，也希望讀者按下列印時能輸出成乾淨的 A4 散步摺頁。",
+      "solution": "建立專屬的 CSS `@media print` 樣式與響應式字級比例，確保螢幕閱讀與紙本輸出都有一致的階層與留白美感。",
+      "outcome": "被兩所設計系課程收錄為網頁排版與響應式設計參考案例。",
+      "links": [
+        { "label": "散步指南（範例連結）", "url": "https://example.com/field-notes" }
+      ]
+    }
+  ],
+  "experience": {
+    "index": "03",
+    "label": "經歷",
+    "heading": "工作與學習軌跡",
+    "items": [
+      {
+        "period": "2024 — 至今",
+        "title": "獨立全端開發者 / 介面設計師",
+        "org": "自由接案 · 台北",
+        "description": "協助品牌與創作者規劃雙語形象網站、個人作品集與輕量 Python 網頁工具，提供從內容架構、UI 設計到 Vercel 部署的完整交付。"
+      },
+      {
+        "period": "2022 — 2024",
+        "title": "產品工程師（Python / Web）",
+        "org": "晨曦數位設計工作室",
+        "description": "主導內部內容管理模板與客戶展示站開發，將 FastAPI 與 Jinja2 導入團隊標準流程，縮短中小型網站建置時間 40%。"
+      },
+      {
+        "period": "2018 — 2022",
+        "title": "資訊傳播學系 學士",
+        "org": "國立示範大學（範例）",
+        "description": "修習網頁程式設計、編輯採訪與視覺排版，畢業專題以雙語數位刊物獲得校內設計優選。"
+      }
+    ]
+  },
+  "skills": {
+    "index": "04",
+    "label": "技能",
+    "heading": "常用的工具與方法",
+    "groups": [
+      {
+        "title": "後端與架構",
+        "items": ["Python 3", "FastAPI", "Jinja2", "RESTful 設計", "JSON / YAML 結構化資料", "Git / GitHub"]
+      },
+      {
+        "title": "前端與排版",
+        "items": ["語意化 HTML5", "CSS Grid / Flexbox", "響應式設計（RWD）", "Vanilla JavaScript", "無障礙對比設計", "列印樣式設計"]
+      },
+      {
+        "title": "設計與內容",
+        "items": ["資訊架構規劃", "雜誌風排版系統", "Figma 原型製作", "雙語內容編排", "SEO / Open Graph", "Vercel 部署流程"]
+      }
+    ]
+  },
+  "contact": {
+    "index": "05",
+    "label": "聯絡",
+    "heading": "歡迎寫信聊聊你的想法",
+    "description": "不論是合作提案、網站改版，或只是想交流 Python 與網頁排版，都很歡迎直接透過 Email 或下方社群聯繫我。",
+    "email_cta": "寄送 Email",
+    "copy_cta": "複製信箱",
+    "copied_toast": "已複製 Email 位址",
+    "social_label": "社群與連結",
+    "socials": [
+      { "label": "GitHub", "handle": "@summerlin-demo", "url": "https://github.com" },
+      { "label": "LinkedIn", "handle": "in/summerlin-demo", "url": "https://linkedin.com" },
+      { "label": "Threads", "handle": "@summerlin.notes", "url": "https://www.threads.net" }
+    ]
+  },
+  "footer": {
+    "copyright": "© 2026 林知夏 · 範例作品集",
+    "colophon": "使用 Python / FastAPI / Jinja2 打造，部署於 Vercel。",
+    "back_top": "回到頂部"
+  },
+  "not_found": {
+    "code": "404",
+    "heading": "找不到這個頁面",
+    "description": "網址可能已經移動或輸入有誤，請回到首頁繼續瀏覽作品集。",
+    "cta": "返回首頁"
+  }
+}

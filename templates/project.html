@@ -1,0 +1,88 @@
+{% extends "base.html" %}
+{% from "_cover.html" import project_cover %}
+
+{% block content %}
+<article class="case-study">
+  <div class="container">
+    <a href="/{{ lang }}#projects" class="back-link mono">{{ content.projects_section.back_to_list }}</a>
+
+    <header class="case-header">
+      <p class="eyebrow mono">{{ project.number }} / {{ project.category }}</p>
+      <h1 class="case-title serif">{{ project.title }}</h1>
+      <p class="case-summary">{{ project.summary }}</p>
+
+      <div class="case-meta-grid">
+        <div class="meta-cell">
+          <span class="meta-label mono">{{ content.projects_section.detail_labels.year }}</span>
+          <span class="meta-value">{{ project.year }}</span>
+        </div>
+        <div class="meta-cell">
+          <span class="meta-label mono">{{ content.projects_section.detail_labels.duration }}</span>
+          <span class="meta-value">{{ project.duration }}</span>
+        </div>
+        <div class="meta-cell">
+          <span class="meta-label mono">{{ content.projects_section.detail_labels.role }}</span>
+          <span class="meta-value">{{ project.role }}</span>
+        </div>
+        <div class="meta-cell">
+          <span class="meta-label mono">{{ content.projects_section.detail_labels.stack }}</span>
+          <span class="meta-value">{{ project.stack | join(' · ') }}</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="case-cover">
+      {{ project_cover(project, large=true) }}
+    </div>
+
+    <div class="case-body">
+      <div class="case-chapter">
+        <h2 class="chapter-label mono">{{ content.projects_section.detail_labels.overview }}</h2>
+        <p>{{ project.overview }}</p>
+      </div>
+      <div class="case-chapter">
+        <h2 class="chapter-label mono">{{ content.projects_section.detail_labels.challenge }}</h2>
+        <p>{{ project.challenge }}</p>
+      </div>
+      <div class="case-chapter">
+        <h2 class="chapter-label mono">{{ content.projects_section.detail_labels.solution }}</h2>
+        <p>{{ project.solution }}</p>
+      </div>
+      <div class="case-chapter">
+        <h2 class="chapter-label mono">{{ content.projects_section.detail_labels.outcome }}</h2>
+        <p>{{ project.outcome }}</p>
+      </div>
+
+      {% if project.links %}
+        <div class="case-chapter">
+          <h2 class="chapter-label mono">{{ content.projects_section.detail_labels.links }}</h2>
+          <div class="case-links">
+            {% for link in project.links %}
+              <a href="{{ link.url }}" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                {{ link.label }} ↗
+              </a>
+            {% endfor %}
+          </div>
+        </div>
+      {% endif %}
+    </div>
+
+    {% if prev_project or next_project %}
+      <nav class="case-pagination" aria-label="Project navigation">
+        {% if prev_project %}
+          <a href="/{{ lang }}/projects/{{ prev_project.slug }}" class="pager-link pager-prev">
+            <span class="mono pager-label">← {{ content.projects_section.prev_project }}</span>
+            <span class="serif pager-title">{{ prev_project.title }}</span>
+          </a>
+        {% endif %}
+        {% if next_project %}
+          <a href="/{{ lang }}/projects/{{ next_project.slug }}" class="pager-link pager-next">
+            <span class="mono pager-label">{{ content.projects_section.next_project }} →</span>
+            <span class="serif pager-title">{{ next_project.title }}</span>
+          </a>
+        {% endif %}
+      </nav>
+    {% endif %}
+  </div>
+</article>
+{% endblock %}
